@@ -77,7 +77,7 @@ $instance->login_as("john");
 ```
 
 ### logout()
-Removes the second username after using the [login_as()](#login_as()) function.
+Removes the second username after using the [login_as()](#login_as) function.
 ```PHP
 // ...
 
