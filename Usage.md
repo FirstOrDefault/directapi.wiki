@@ -31,7 +31,7 @@ Since DirectApi is simply a wrapper for the DirectAdmin API, it does not offer a
 
 A list of DirectAdmin API commands can be found on the [DirectAdmin Wiki](https://www.directadmin.com/api.php).
 
-### get()
+### get_api()
 The get function is used to send a GET request to the DirectAdmin API. Within it, you specify which command you want DirectAdmin to execute minus the CMD_API_ prefix and (optionally) the data to send with it.
 ```PHP
 // ...
@@ -42,7 +42,7 @@ $result = $instance->get("SHOW_DOMAINS");
 // ...
 ```
 
-### post()
+### post_api()
 The post function is used to send a POST request to the DirectAdmin API, using the same variables as in the get() method described above. However this time the data is required.
 ```PHP
 // ...
